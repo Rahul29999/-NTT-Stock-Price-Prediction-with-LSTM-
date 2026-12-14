@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+.env
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Data and generated artifacts
+data/*.xlsx
+data/*.csv
+models/*
+!models/.gitkeep
+reports/*.csv
+reports/*.json
+reports/*.png
