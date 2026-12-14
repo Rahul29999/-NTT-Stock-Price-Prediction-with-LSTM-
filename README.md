@@ -22,7 +22,6 @@ This project explores historical NTT stock-price data and evaluates a Long Short
 
 The original notebook reports an LSTM **in-sample reconstruction RMSE of approximately 3.094 price units** and generates a recursive 30-step forecast. The notebook also contains a separate classical-regression experiment on randomly generated synthetic data; those R² scores are not NTT-stock benchmark results and are identified separately below.
 
-> **Scope and usage:** This repository is a research/learning prototype, not a validated financial product or investment signal. Forecasts are model outputs, not guarantees or recommendations.
 
 ## Key Results
 
